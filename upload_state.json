@@ -306,5 +306,75 @@
     "hash": "4debb489df412e69c8c9ac8ae1eb7d4b",
     "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtouseyoutubelivewithopti-gaj3x0vn3wpa",
     "chunks_est": 1
+  },
+  "360059386254": {
+    "title": "How to Use the YouTube Playlist App with OptiSigns",
+    "file": "articles/how-to-use-the-youtube-playlist-app-with-optisigns.md",
+    "hash": "e668fa0f566406ef807a13c458f1d4ed",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtousetheyoutubeplaylista-pukk6423lo8r",
+    "chunks_est": 1
+  },
+  "360051014773": {
+    "title": "Show YouTube video's subtitle/closed caption",
+    "file": "articles/show-youtube-video-s-subtitle-closed-caption.md",
+    "hash": "aeef1f01f4aebe3b02f2fa2984086389",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/showyoutubevideossubtitlecl-slniqlqsxoq1",
+    "chunks_est": 1
+  },
+  "360016254994": {
+    "title": "How to Display Vimeo Videos with OptiSigns",
+    "file": "articles/how-to-display-vimeo-videos-with-optisigns.md",
+    "hash": "bb418579566497ee9db6bc402ebb2e6a",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtodisplayvimeovideoswith-9mc8u12unu70",
+    "chunks_est": 3
+  },
+  "16364134190355": {
+    "title": "How to use Streaming App with OptiSigns",
+    "file": "articles/how-to-use-streaming-app-with-optisigns.md",
+    "hash": "da6fc5f0b48644b7b90440de819f0a25",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtousestreamingappwithopt-u7paih1rzlaf",
+    "chunks_est": 1
+  },
+  "360016494933": {
+    "title": "How to use iMovie content with OptiSigns?",
+    "file": "articles/how-to-use-imovie-content-with-optisigns.md",
+    "hash": "72474d77402591466b69aee32bd82336",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtouseimoviecontentwithop-hfl4b8giq7p8",
+    "chunks_est": 1
+  },
+  "33382537925267": {
+    "title": "Making a Video Wall with OptiSigns (Video Wall App)",
+    "file": "articles/making-a-video-wall-with-optisigns-video-wall-app.md",
+    "hash": "1379925173b181754bf1179ea8e5349a",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/makingavideowallwithoptisig-na1zyng0vvif",
+    "chunks_est": 6
+  },
+  "14502723487379": {
+    "title": "How to use AeriCast Add-on for Wireless Presentation and Video Conferencing",
+    "file": "articles/how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md",
+    "hash": "b8d94b567ccc1f08c407b4bc063ee143",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtouseaericastaddonforwir-ct186uvco5fy",
+    "chunks_est": 2
+  },
+  "360038992973": {
+    "title": "Video Codec or Video Playback Issues and How to Re-encode Videos",
+    "file": "articles/video-codec-or-video-playback-issues-and-how-to-re-encode-videos.md",
+    "hash": "afc1505617a2d9a618dd889ef74dbf67",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/videocodecorvideoplaybackis-aecn76n0bnzj",
+    "chunks_est": 2
+  },
+  "360048660813": {
+    "title": "How to use Facebook Live Stream App",
+    "file": "articles/how-to-use-facebook-live-stream-app.md",
+    "hash": "2c1701457aaab63d2d7bc3b1a482eec1",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtousefacebooklivestreama-pengv7dkck5r",
+    "chunks_est": 2
+  },
+  "28421615261971": {
+    "title": "Roku Troubleshooting guide",
+    "file": "articles/roku-troubleshooting-guide.md",
+    "hash": "77eac042cd33b0937f6881f6a196fe11",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/rokutroubleshootingguide-s3p76icgs3jb",
+    "chunks_est": 2
   }
 }
