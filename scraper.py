@@ -7,7 +7,7 @@ from markdownify import markdownify as md
 
 BASE_URL = "https://support.optisigns.com/api/v2/help_center/en-us/articles.json"
 OUTPUT_DIR = "articles"
-MAX_ARTICLES = 40  # Lấy dư để chắc chắn >= 30 bài
+MAX_ARTICLES = 40 
 
 
 def slugify(text: str) -> str:
@@ -19,9 +19,7 @@ def slugify(text: str) -> str:
 def html_to_clean_markdown(html_content: str) -> str:
     if not html_content:
         return ""
-    # Chuyển HTML -> Markdown, dùng heading kiểu # (ATX)
     markdown = md(html_content, heading_style="ATX", strip=["script", "style", "iframe"])
-    # Loại bỏ các dòng trống dư thừa
     markdown = re.sub(r"\n{3,}", "\n\n", markdown)
     return markdown.strip()
 
@@ -36,7 +34,6 @@ def fetch_articles(limit: int = MAX_ARTICLES):
         data = resp.json()
 
         for item in data.get("articles", []):
-            # Bỏ qua bài viết nháp hoặc trống
             if item.get("draft") or not item.get("body"):
                 continue
             articles.append(item)
@@ -63,7 +60,6 @@ def save_articles_to_md(articles):
         body_md = html_to_clean_markdown(art.get("body", ""))
         full_md = f"# {title}\n\nArticle URL: {html_url}\nUpdated At: {updated_at}\n\n---\n\n{body_md}\n"
 
-        # Tính hash để dùng cho tính năng delta sync ở Bước 2 & 3
         content_hash = hashlib.md5(full_md.encode("utf-8")).hexdigest()
 
         with open(filepath, "w", encoding="utf-8") as f:
@@ -78,7 +74,6 @@ def save_articles_to_md(articles):
             "hash": content_hash,
         }
 
-    # Lưu metadata để lần sau so sánh added / updated / skipped
     with open("state.json", "w", encoding="utf-8") as f:
         json.dump(metadata, f, indent=2, ensure_ascii=False)
 
