@@ -1,6 +1,6 @@
 # it-sync-bot-2026
 
-Automated knowledge-base scraper and delta-sync pipeline that ingests OptiSigns support articles into a Google Gemini File Search Store for the OptiBot customer-support assistant.
+Automated knowledge-base scraper and delta-sync pipeline that ingests help-center support articles into a Google Gemini File Search Store for a customer-support AI assistant.
 
 ## Architecture & Chunking Strategy
 
@@ -47,10 +47,10 @@ docker run --rm -e GEMINI_API_KEY=your_key -e FILE_SEARCH_STORE_NAME=your_store 
 ## Daily Job & Logs
 
 - **Schedule**: GitHub Actions ([`.github/workflows/daily.yml`](.github/workflows/daily.yml)) runs `python main.py` daily at `00:00 UTC` (with `workflow_dispatch` enabled for manual runs) using `GEMINI_API_KEY` and `FILE_SEARCH_STORE_NAME` repository secrets.
-- **Job Logs**: [Daily KB Sync Workflow Runs](https://github.com/th-nhan/it-sync-bot-2026/actions/workflows/daily.yml)
+- **Job Logs**: [Daily KB Sync Workflow Runs](https://github.com/th-nhan/it-sync-bot-2026/actions/workflows/daily.yml) · [Latest Run Log](https://github.com/th-nhan/it-sync-bot-2026/actions/runs/50259295520/job/155013725737)
 
 ## Assistant Verification Screenshot
 
 Sanity check running `test_bot.py` for `"How do I add a YouTube video?"` with `Article URL:` citation:
 
-![OptiBot Assistant Demo](assets/assistant-demo.jpg)
+![Assistant Demo](assets/assistant-demo.jpg)
