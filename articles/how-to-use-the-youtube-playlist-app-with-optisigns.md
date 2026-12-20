@@ -1,7 +1,7 @@
 # How to Use the YouTube Playlist App with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns
-Updated At: 2026-12-17T20:43:21Z
+Updated At: 2026-11-25T17:55:35Z
 
 ---
 
