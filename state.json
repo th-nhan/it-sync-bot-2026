@@ -1,4 +1,36 @@
 {
+  "59043718910611": {
+    "title": "Mute a Screen or Change Its Volume",
+    "slug": "mute-a-screen-or-change-its-volume",
+    "file": "articles/mute-a-screen-or-change-its-volume.md",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "hash": "a41fc687d5bc4f1b05df40d39e0d7012"
+  },
+  "59043702015891": {
+    "title": "Get a New Pairing Code for Your Screen",
+    "slug": "get-a-new-pairing-code-for-your-screen",
+    "file": "articles/get-a-new-pairing-code-for-your-screen.md",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "hash": "cc2003b3307ed955876f57a3ba396db0"
+  },
+  "59043693139603": {
+    "title": "OptiSigns Plans and Pricing",
+    "slug": "optisigns-plans-and-pricing",
+    "file": "articles/optisigns-plans-and-pricing.md",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "hash": "5bd72e9557d02b1cc588832b5dd42e48"
+  },
+  "59039625496211": {
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "slug": "forgot-your-password-or-didn-t-get-the-reset-email",
+    "file": "articles/forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "hash": "659c4c04f61275baa33629c25443031f"
+  },
   "58353855836307": {
     "title": "How to Use Trash to Restore Deleted Content",
     "slug": "how-to-use-trash-to-restore-deleted-content",
@@ -76,8 +108,8 @@
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
     "file": "articles/how-to-display-datadog-dashboards-on-optisigns.md",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z",
-    "hash": "f48e702a6644d66af31b694f776bc478"
+    "updated_at": "2026-12-28T18:18:48Z",
+    "hash": "f77e1012745462585d621d84e9f50c20"
   },
   "55906396437523": {
     "title": "How to Use the Weather Radar App",
@@ -140,8 +172,8 @@
     "slug": "how-to-display-grafana-dashboards-on-optisigns",
     "file": "articles/how-to-display-grafana-dashboards-on-optisigns.md",
     "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
-    "updated_at": "2026-11-25T17:12:48Z",
-    "hash": "4cc88128df08560cd258b3863929574f"
+    "updated_at": "2026-12-28T18:19:10Z",
+    "hash": "7e787478aeda60d6db689fe954397a4d"
   },
   "55416186918163": {
     "title": "How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast",
@@ -180,8 +212,8 @@
     "slug": "device-management-and-mass-provisioning",
     "file": "articles/device-management-and-mass-provisioning.md",
     "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
-    "updated_at": "2026-11-25T17:47:47Z",
-    "hash": "904253cc21c43d6fbbbf94b4cd0fd33c"
+    "updated_at": "2026-12-28T22:04:49Z",
+    "hash": "ce4140c04f89c842887c1f12d48db813"
   },
   "53293393593491": {
     "title": "Refer & Earn: OptiSigns Referral Program",
@@ -287,38 +319,6 @@
     "updated_at": "2026-11-25T17:03:43Z",
     "hash": "67e7e540c25e17145aafb315dd5bc83c"
   },
-  "48626115821459": {
-    "title": "How to Use the YouTube Dashboard App",
-    "slug": "how-to-use-the-youtube-dashboard-app",
-    "file": "articles/how-to-use-the-youtube-dashboard-app.md",
-    "url": "https://support.optisigns.com/hc/en-us/articles/48626115821459-How-to-Use-the-YouTube-Dashboard-App",
-    "updated_at": "2026-11-25T17:03:44Z",
-    "hash": "125d57885838e5c66c138ef0baae8f45"
-  },
-  "48241081473043": {
-    "title": "Operational Schedule Troubleshooting",
-    "slug": "operational-schedule-troubleshooting",
-    "file": "articles/operational-schedule-troubleshooting.md",
-    "url": "https://support.optisigns.com/hc/en-us/articles/48241081473043-Operational-Schedule-Troubleshooting",
-    "updated_at": "2026-11-25T17:47:41Z",
-    "hash": "0ce53078d2f52b01caf9109467a138e8"
-  },
-  "45619214182803": {
-    "title": "How to Set Up an Outlook Calendar App with Shared Permissions",
-    "slug": "how-to-set-up-an-outlook-calendar-app-with-shared-permissions",
-    "file": "articles/how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md",
-    "url": "https://support.optisigns.com/hc/en-us/articles/45619214182803-How-to-Set-Up-an-Outlook-Calendar-App-with-Shared-Permissions",
-    "updated_at": "2026-11-25T17:47:35Z",
-    "hash": "03abf4cf15187e5b0285f91bb52aa8b9"
-  },
-  "44890229616403": {
-    "title": "Using an Enterprise Network (802.1x) with OptiSigns",
-    "slug": "using-an-enterprise-network-802-1x-with-optisigns",
-    "file": "articles/using-an-enterprise-network-802-1x-with-optisigns.md",
-    "url": "https://support.optisigns.com/hc/en-us/articles/44890229616403-Using-an-Enterprise-Network-802-1x-with-OptiSigns",
-    "updated_at": "2026-11-25T17:03:53Z",
-    "hash": "449a47da0e0bd88dcfc198d6a393ea7f"
-  },
   "360051014713": {
     "title": "How to Use YouTube with OptiSigns",
     "slug": "how-to-use-youtube-with-optisigns",
@@ -326,6 +326,14 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns",
     "updated_at": "2026-11-25T18:07:32Z",
     "hash": "fc7bdf11e80c6147f2f4131782aea840"
+  },
+  "48626115821459": {
+    "title": "How to Use the YouTube Dashboard App",
+    "slug": "how-to-use-the-youtube-dashboard-app",
+    "file": "articles/how-to-use-the-youtube-dashboard-app.md",
+    "url": "https://support.optisigns.com/hc/en-us/articles/48626115821459-How-to-Use-the-YouTube-Dashboard-App",
+    "updated_at": "2026-11-25T17:03:44Z",
+    "hash": "125d57885838e5c66c138ef0baae8f45"
   },
   "360060202914": {
     "title": "How to use YouTube Channel with OptiSigns ",
@@ -356,8 +364,8 @@
     "slug": "how-to-use-the-youtube-playlist-app-with-optisigns",
     "file": "articles/how-to-use-the-youtube-playlist-app-with-optisigns.md",
     "url": "https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns",
-    "updated_at": "2026-11-25T17:55:35Z",
-    "hash": "712f228c2d6ea9684c6bc66a455284e4"
+    "updated_at": "2026-12-17T20:43:21Z",
+    "hash": "e668fa0f566406ef807a13c458f1d4ed"
   },
   "360051014773": {
     "title": "Show YouTube video's subtitle/closed caption",

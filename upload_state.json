@@ -64,9 +64,9 @@
   },
   "56493703696659": {
     "title": "How to Display Datadog Dashboards on OptiSigns",
-    "file": "articles\\how-to-display-datadog-dashboards-on-optisigns.md",
-    "hash": "f48e702a6644d66af31b694f776bc478",
-    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtodisplaydatadogdashboar-dsdxqegxfoxr",
+    "file": "articles/how-to-display-datadog-dashboards-on-optisigns.md",
+    "hash": "f77e1012745462585d621d84e9f50c20",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtodisplaydatadogdashboar-iknv1sk0c9sb",
     "chunks_est": 5
   },
   "55906396437523": {
@@ -120,10 +120,10 @@
   },
   "55447693635731": {
     "title": "How to Display Grafana Dashboards on OptiSigns",
-    "file": "articles\\how-to-display-grafana-dashboards-on-optisigns.md",
-    "hash": "4cc88128df08560cd258b3863929574f",
-    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtodisplaygrafanadashboar-px9epyobasmx",
-    "chunks_est": 11
+    "file": "articles/how-to-display-grafana-dashboards-on-optisigns.md",
+    "hash": "7e787478aeda60d6db689fe954397a4d",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtodisplaygrafanadashboar-dnz8pe3nlfpb",
+    "chunks_est": 7
   },
   "55416186918163": {
     "title": "How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast",
@@ -155,9 +155,9 @@
   },
   "53497007807251": {
     "title": "Device Management and Mass Provisioning",
-    "file": "articles\\device-management-and-mass-provisioning.md",
-    "hash": "904253cc21c43d6fbbbf94b4cd0fd33c",
-    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/devicemanagementandmassprov-obwilh9bqhz4",
+    "file": "articles/device-management-and-mass-provisioning.md",
+    "hash": "ce4140c04f89c842887c1f12d48db813",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/devicemanagementandmassprov-iqkbaa83hme3",
     "chunks_est": 5
   },
   "53293393593491": {
@@ -310,8 +310,8 @@
   "360059386254": {
     "title": "How to Use the YouTube Playlist App with OptiSigns",
     "file": "articles/how-to-use-the-youtube-playlist-app-with-optisigns.md",
-    "hash": "712f228c2d6ea9684c6bc66a455284e4",
-    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtousetheyoutubeplaylista-j2x2yw59ynz0",
+    "hash": "e668fa0f566406ef807a13c458f1d4ed",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/howtousetheyoutubeplaylista-qbmmn2wslzj9",
     "chunks_est": 1
   },
   "360051014773": {
@@ -376,5 +376,33 @@
     "hash": "77eac042cd33b0937f6881f6a196fe11",
     "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/rokutroubleshootingguide-s3p76icgs3jb",
     "chunks_est": 2
+  },
+  "59043718910611": {
+    "title": "Mute a Screen or Change Its Volume",
+    "file": "articles/mute-a-screen-or-change-its-volume.md",
+    "hash": "a41fc687d5bc4f1b05df40d39e0d7012",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/muteascreenorchangeitsvolum-ls9v185essov",
+    "chunks_est": 2
+  },
+  "59043702015891": {
+    "title": "Get a New Pairing Code for Your Screen",
+    "file": "articles/get-a-new-pairing-code-for-your-screen.md",
+    "hash": "cc2003b3307ed955876f57a3ba396db0",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/getanewpairingcodeforyoursc-u20twwf379c6",
+    "chunks_est": 2
+  },
+  "59043693139603": {
+    "title": "OptiSigns Plans and Pricing",
+    "file": "articles/optisigns-plans-and-pricing.md",
+    "hash": "5bd72e9557d02b1cc588832b5dd42e48",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/optisignsplansandpricing-gamr7ianj2o8",
+    "chunks_est": 2
+  },
+  "59039625496211": {
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "file": "articles/forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "hash": "659c4c04f61275baa33629c25443031f",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/forgotyourpasswordordidntge-8leg1qout714",
+    "chunks_est": 3
   }
 }
