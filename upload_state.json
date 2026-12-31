@@ -404,5 +404,12 @@
     "hash": "659c4c04f61275baa33629c25443031f",
     "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/forgotyourpasswordordidntge-8leg1qout714",
     "chunks_est": 3
+  },
+  "59128338772755": {
+    "title": "Content Approval with Revue",
+    "file": "articles/content-approval-with-revue.md",
+    "hash": "7b42adb4ab9ba1d1ce30921836c90301",
+    "doc_name": "fileSearchStores/optibot-knowledge-base-88x9vxrw3tzj/documents/contentapprovalwithrevue-yqsdo13zhkx7",
+    "chunks_est": 1
   }
 }
